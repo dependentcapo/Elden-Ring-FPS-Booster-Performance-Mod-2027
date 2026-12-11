@@ -93,3 +93,4 @@ Community forum: https://gamex-fps-booster.forumotion.com/f28-elden-ring-fps-boo
 ## Keywords
 
 *elden ring fps booster, elden ring fps boost, elden ring performance mod, elden ring optimization, elden ring mod, elden ring mods, fps booster, performance mod*
+ 
